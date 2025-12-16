@@ -1,0 +1,4 @@
+[workspace]
+members = ["voxeng-client"]
+default-members = ["voxeng-client"]
+resolver = "2"
